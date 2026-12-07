@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [1.0.0-rc.4] - 2026-12-07
+
+Go toolchain go1.26.11 since `v1.0.0-rc.3`. Mira review of
+UI-001 still gates `v1.0.0`, not this RC.
+
 ### Changed
 
 - Go toolchain 1.26.10 → 1.26.11 (`go.mod` toolchain, CI `GO_VERSION`, Dockerfile `golang:1.26.11-alpine`); go1.26.11 includes security fixes to cgo, the go command, the compiler, the linker and net/http.
